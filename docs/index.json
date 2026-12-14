@@ -3,38 +3,38 @@
   "note": "Use base_url (GitHub Pages), not raw.githubusercontent.com: the latter serves text/plain and some calendar clients won't parse it as a calendar feed.",
   "all": {
     "file": "schedule.ics",
-    "count": 73
+    "count": 110
   },
   "by_type": [
     {
       "name": "Cycling",
       "slug": "cycling",
       "file": "schedule-cycling.ics",
-      "count": 4
+      "count": 8
     },
     {
       "name": "Dance",
       "slug": "dance",
       "file": "schedule-dance.ics",
-      "count": 2
+      "count": 5
     },
     {
       "name": "Fit Moves",
       "slug": "fit-moves",
       "file": "schedule-fit-moves.ics",
-      "count": 1
+      "count": 3
     },
     {
       "name": "GAP",
       "slug": "gap",
       "file": "schedule-gap.ics",
-      "count": 2
+      "count": 5
     },
     {
       "name": "Pilates",
       "slug": "pilates",
       "file": "schedule-pilates.ics",
-      "count": 4
+      "count": 6
     },
     {
       "name": "V-Fight",
@@ -46,13 +46,13 @@
       "name": "V-Power",
       "slug": "v-power",
       "file": "schedule-v-power.ics",
-      "count": 5
+      "count": 10
     },
     {
       "name": "Virtual Cycling",
       "slug": "virtual-cycling",
       "file": "schedule-virtual-cycling.ics",
-      "count": 54
+      "count": 72
     }
   ]
 }
