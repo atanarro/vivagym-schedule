@@ -10,7 +10,7 @@
       "name": "Cycling",
       "slug": "cycling",
       "file": "schedule-cycling.ics",
-      "count": 6
+      "count": 4
     },
     {
       "name": "Dance",
@@ -40,19 +40,19 @@
       "name": "V-Fight",
       "slug": "v-fight",
       "file": "schedule-v-fight.ics",
-      "count": 1
+      "count": 2
     },
     {
       "name": "V-Power",
       "slug": "v-power",
       "file": "schedule-v-power.ics",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Virtual Cycling",
       "slug": "virtual-cycling",
       "file": "schedule-virtual-cycling.ics",
-      "count": 55
+      "count": 57
     }
   ]
 }
